@@ -7,6 +7,6 @@ export default axios.create({
   baseURL: 'https://api.unsplash.com',
   //authentication
   headers: {
-    Authorization: 'Client-ID GeMshcpseiTtNj-WninhNaptxfS9X95uIK7f-YAUm5M',
+    Authorization: `Client-ID ${process.env.REACT_APP_UNSPLASH_ACCESS_KEY}`,
   },
 });
